@@ -8,7 +8,7 @@ This project delivers an interactive Spend Analysis Dashboard created in Microso
 ---
 
 ##  Data Source
-[Company Purchasing Dataset](https://www.kaggle.com/datasets/shahriarkabir/company-purchasing-dataset) by Shahriar Kabir on Kaggle (CC0: Public Domain). It contains 500 synthetic procurement transactions from 2024 and no real company data.
+[Company Purchasing Dataset](https://www.kaggle.com/datasets/shahriarkabir/company-purchasing-dataset) by Shahriar Kabir on Kaggle (CC0: Public Domain). It contains 500 synthetic procurement transactions from 2024 and no real company data. The source lists prices in USD. For this project, the amounts are treated as euros (1:1, no currency conversion).
 
 ---
 
