@@ -24,7 +24,7 @@ This project delivers an interactive Spend Analysis Dashboard created in Microso
 
 | Category | Spend (€) | Share (%) | ABC Class | Strategic Recommendation |
 | :--- | :--- | :--- | :--- | :--- |
-| **Electronics** | 697.805,23 € | 56,25 % | **A** | High-value priority: Dual-sourcing assessment to mitigate high supplier concentration risks. |
+| **Electronics** | 697.805,23 € | 56,25 % | **A** | High-value priority: Bundle laptop demand and compare prices across the five suppliers. |
 | **Software** | 336.018,00 € | 27,09 % | **B** | Strategic sourcing: Conduct contract & license model reviews for cost reduction. |
 | **Furniture** | 172.818,61 € | 13,93 % | **B** | Strategic sourcing: Evaluate supplier performance and negotiate volume terms. |
 | **Accessories** | 20.857,24 € | 1,68 % | **C** | Process optimization: Implement standard catalog purchasing to reduce manual efforts. |
